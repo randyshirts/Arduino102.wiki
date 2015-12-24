@@ -8,7 +8,7 @@ Click the links to watch each video
 [Light Tracker](https://www.youtube.com/watch?v=ppkMosS0PoI)  
       
 **Read the lesson**  
-[Lesson6.pdf](https://github.com/randyshirts/Arduino102/Lesson6_PhotoResistor.pdf)    
+[Lesson6.pdf](https://github.com/randyshirts/Arduino102/blob/master/Lesson6_PhotoResistor.pdf)    
     
 **Play with the circuit simulator**  
 Circuit Simulator - right-click the link and select 'open in new tab'  
@@ -21,7 +21,7 @@ _Light up an LED when reistance is low. Use a pot to simulate a photo resistor_
 1. Go to 'circuits' and select blank circuit at the bottom.  
   
 1. Make your circuit look like the following picture  
-![Photo Resistor](https://github.com/randyshirts/Arduino102/Circuit_06/Photoresistor sim using pot.jpg)
+![Photo Resistor](https://github.com/randyshirts/Arduino102/blob/master/Circuit_06/Photoresistor%20sim%20using%20pot.jpg)
   
 1. Go to 'draw', the voltage sources are in the 'inputs and sources' - you have to click and drag to place each part.  
    
