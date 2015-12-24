@@ -1,33 +1,40 @@
-**Learn about electrical current and voltage**  
+**Learn About How Photo Resistors or Light Dependant Resistors(LDRs) Work**  
 Click the links to watch each video  
-[Voltage and Current Video](https://www.youtube.com/watch?v=l8JS8BbrVOg)  
-[Voltage and Current Video #2](https://www.youtube.com/watch?v=-Rb9guSEeVE)  
+[DA Physics Photo Resistor](https://www.youtube.com/watch?v=o4Kb8qSsX0o)  
   
-**Learn what Resistors, LEDs, and Voltage Sources are**  
-[Batteries Video](https://www.youtube.com/watch?v=u4FpbaMW5sk)  
-[Resistors Video](https://www.youtube.com/watch?v=G3H5lKoWPpY&list=PLkyBCj4JhHt8DFH9QysGWm4h_DOxT93fb&index=6)  
-LEDs are little more complicated, this is a good video but don't feel bad if it goes over your head  
-[LED Video](https://www.youtube.com/watch?v=GodkGafZsh4)  
-  
+**Learn what LDRs can be used for**  
+[Street Lights](https://www.youtube.com/watch?v=GU1F-EgXFAQ)  
+[Laser Trip-wire Circuit](https://www.youtube.com/watch?v=BNfGoy5dqbg)  
+[Light Tracker](https://www.youtube.com/watch?v=ppkMosS0PoI)  
+      
 **Read the lesson**  
-SIK_Lesson1.pdf  
+[Lesson6.pdf](Arduino102/Lesson6_PhotoResistor.pdf)    
     
 **Play with the circuit simulator**  
 Circuit Simulator - right-click the link and select 'open in new tab'  
 [Circuit Simulator](http://lushprojects.com/circuitjs/)  
   
-_Hook up a power source, a resistor, and an LED_  
+_Light up an LED when reistance is low. Use a pot to simulate a photo resistor_    
+  
+1. Click the link that says 'Click here to open the simulator in a full window'    
   
 1. Go to 'circuits' and select blank circuit at the bottom.  
   
+1. Make your circuit look like the following picture  
+![Photo Resistor](Arduino102/Circuit_06/Photoresistor sim using pot.jpg)
+  
 1. Go to 'draw', the voltage sources are in the 'inputs and sources' - you have to click and drag to place each part.  
    
-1. The resistors are the 2nd item on the list under draw.  
+1. The resistors are the 2nd item on the list under draw.  Right-click on it and change the resistance to 330.   
      
 1. The LEDs are in the 'Outputs and labels' section under draw.  
-     
+    
+1. The potentiometer is in the 'Passive Components' section. Right-click on it and change the resistance to 500.  
+   
 1. Use wires (first item in the draw list) to connect your parts.  
      
+1. Change the resistance of the pot by changing the slider on the right side of the screen. This is what the photo resistor does when it senses light. The higher the resistance the lighter it is. Low resistance means it is dark.   
+  
 1. Does your circuit light up? (LEDs only work if you have the positive and negative ends hooked up correctly) if not try disconnecting your power source by deleting the wires connected to it (right-click on the wire and select delete)
 then press space bar, then select one end of the power source and drag it until it turns around.  
      
@@ -35,4 +42,4 @@ then press space bar, then select one end of the power source and drag it until 
   
 1. After you get it to light you can change the color of the LED by right-clicking on the LED and selecting 'edit' then put 1's and 0's in the color boxes to make the color you want.  
      
-1. Also try right-clicking on the resistor to edit it also. Try changing the value from 100 to 330. make it smaller and bigger and see how the current changes.  
+ 
