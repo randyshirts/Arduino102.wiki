@@ -23,8 +23,10 @@ _Light up an LED when reistance is low. Use a pot to simulate a photo resistor_
 1. Make your circuit look like the following picture  
 ![Photo Resistor](https://github.com/randyshirts/Arduino102/blob/master/Circuit_06/Photoresistor%20sim%20using%20pot.jpg)
   
-1. Go to 'draw', the voltage sources are in the 'inputs and sources' - you have to click and drag to place each part.  
-   
+1. Go to 'draw', the voltage sources are in the 'inputs and sources' - Select 'Voltage Source (2-Terminal)'  
+  
+1. You have to click and drag to place each part at the spot where you want to place them, to move a component after it is placed press the space bar then click on the object and drag it.  
+    
 1. The resistors are the 2nd item on the list under draw.  Right-click on it and change the resistance to 330.   
      
 1. The LEDs are in the 'Outputs and labels' section under draw.  
