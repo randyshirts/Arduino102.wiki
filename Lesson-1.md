@@ -46,17 +46,18 @@ then press space bar, then select one end of the power source and drag it until 
   
 1. This circuit works by reading the voltage across the photo resistor using an analog port, then turning on the light at a brightness that corresponds to the voltage read by the analog port. The LED brightness is changed by sending out a [PWM](http://makezine.com/2011/06/01/circuit-skills-pwm-pulse-width-modulation-sponsored-by-jameco-electronics/) signal out of a digital port.  
        
-1. The code can be pulled from this github repository by:  
-1. Open Github desktop on your computer.  
+1. The code can be pulled from this github repository by doing the following:  
   
-1. Select Arduino102 on the left side.  
+  1. Open Github desktop on your computer.  
   
-1. Click the 'Sync' button on the right.  
+  1. Select Arduino102 on the left side.  
   
-1. Click the 'Branch' button on the top of the screen next to where it says 'master'  
+  1. Click the 'Sync' button on the right.  
   
-1. Put your name as the name of the new branch.
+  1. Click the 'Branch' button on the top of the screen next to where it says 'master'  
   
-1. Click create new branch.
+  1. Put your name as the name of the new branch.
   
-1. Open Atmel Studio and open the 'Circuit6' project in your Arduino102 directory on your computer.
+  1. Click create new branch.
+  
+  1. Open Atmel Studio and open the 'Circuit6' project in your Arduino102 directory on your computer.
