@@ -50,23 +50,23 @@ then press space bar, then select one end of the power source and drag it until 
 
 1. The code can be pulled from this github repository by doing the following:  
   
-  A. Open Github desktop on your computer.  
+  1. Open Github desktop on your computer.  
   
-  A. Select Arduino102 on the left side.  
+  1. Select Arduino102 on the left side.  
   
-  A. Click the 'Sync' button on the right.  
+  1. Click the 'Sync' button on the right.  
   
-  A. Click the 'Branch' button on the top of the screen next to where it says 'master'  
+  1. Click the 'Branch' button on the top of the screen next to where it says 'master'  
   
-  A. Put your name as the name of the new branch.
+  1. Put your name as the name of the new branch.
   
-  A. Click create new branch.
+  1. Click create new branch.
   
-  A. Open Atmel Studio and open the 'Circuit6' project in your Arduino102 directory on your computer.  
+  1. Open Atmel Studio and open the 'Circuit6' project in your Arduino102 directory on your computer.  
     
 1. Change the circuit and the code by:  
   
-  A. Using a buzzer to make a sound when the light goes off.  
+  1. Using a buzzer to make a sound when the light goes off.  
 
-  A. Connecting a switch to turn the device on and off.  
+  1. Connecting a switch to turn the device on and off.  
     
