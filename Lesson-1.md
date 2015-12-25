@@ -44,7 +44,7 @@ then press space bar, then select one end of the power source and drag it until 
   
 **Build the circuit from the lesson**  
   
-1. This circuit works by reading the voltage across the photo resistor using an analog port, then turning on the light at a brightness that corresponds to the voltage read by the analog port. The LED brightness is changed by sending out a [PWM](http://makezine.com/2011/06/01/circuit-skills-pwm-pulse-width-modulation-sponsored-by-jameco-electronics/) signal out of a digital port.  
+1. This circuit works by reading the voltage across the photo resistor using an analog port, then turning on the light at a brightness that corresponds to the voltage read by the analog port. The LED brightness is changed by sending out a [PWM](http://makezine.com/2011/06/01/circuit-skills-pwm-pulse-width-modulation-sponsored-by-jameco-electronics/) signal out of a digital port using [AnalogWrite](https://www.arduino.cc/en/Reference/AnalogWrite).  
        
 1. Refer to the [lesson 6 pdf](https://github.com/randyshirts/Arduino102/blob/master/Lesson6_PhotoResistor.pdf) for instructions
 
@@ -66,7 +66,7 @@ then press space bar, then select one end of the power source and drag it until 
     
 1. Change the circuit and the code by:  
   
-  1. Using a buzzer to make a sound when the light goes off.  
+  1. Using a buzzer to make a sound when the light goes off (hint: use [AnalogWrite](https://www.arduino.cc/en/Reference/AnalogWrite) to make the buzzer make a sound).  
 
   1. Connecting a switch to turn the device on and off.  
     
