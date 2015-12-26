@@ -52,9 +52,7 @@ then press space bar, then select one end of the power source and drag it until 
   
 1. Build the circuit in the lesson from the step above.  
   
-1. Build the code and upload it to your Arduino board. 
-  
-1. The code can be pulled from this github repository by doing the following:  
+1. Build the code and upload it to your Arduino board. The code can be pulled from this github repository by doing the following:  
   
   1. Open Github desktop on your computer.  
   
@@ -66,6 +64,12 @@ then press space bar, then select one end of the power source and drag it until 
   
   1. Open Atmel Studio and open the 'Circuit6' project in your Arduino102 directory on your computer.  
     
+  1. Read through the code for 'Circuit 6' ad try to understand as much as you can. Pay special attention to the manualTune function.   
+
+  1. Trace through your circuit and double-check everything is correct.
+  
+  1. Plug in your board to your computer.  
+
   1. Select 'Visual Micro' from the menu bar at the top of the screen. 
     
   1. Select the COM port with the highest number. (If all you have is 1 and 2 your board isn't showing up on your computer - make sure your cable connections are good)  
@@ -78,7 +82,7 @@ then press space bar, then select one end of the power source and drag it until 
     
 1. Change the circuit and the code by:  
   
-  1. Using a buzzer to make a sound when the light goes off (hint: use [AnalogWrite](https://www.arduino.cc/en/Reference/AnalogWrite) to make the buzzer make a sound).  
+  1. Using a buzzer to make a sound when the light goes off (hint: use [AnalogWrite](https://www.arduino.cc/en/Reference/AnalogWrite) to make the buzzer make a sound). Remember that the piezo buzzers need more current than LEDs.   
 
   1. Connecting a switch to turn the device on and off.  
     
