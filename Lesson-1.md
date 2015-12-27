@@ -78,11 +78,17 @@ then press space bar, then select one end of the power source and drag it until 
     
   1. Press the green arrow to upload. Check the output to make sure upload succeeded.  
     
-  1. Try putting your hand over the photo resistor to see if your light comes on.     
+  1. Try putting your hand over the photo resistor to see if your light changes brightness.
+    
+  1. Adjust the 'map' function call inside of the manualTune function to make the light turn off completely when there is no light.  
+    
+  1. Adjust the 'map' function call inside of the manualTune function to make the light turn on when there is no light.       
     
 1. Change the circuit and the code by:  
   
-  1. Using a buzzer to make a sound when the light goes off (hint: use [AnalogWrite](https://www.arduino.cc/en/Reference/AnalogWrite) to make the buzzer make a sound). Remember that the piezo buzzers need more current than LEDs.   
+  1. Use a buzzer to make a sound when the light goes off (hint: use [AnalogWrite](https://www.arduino.cc/en/Reference/AnalogWrite) to make the buzzer make a sound). Remember that the piezo buzzers need more current than LEDs.   
+    
+  1. Make the circuit that you designed in the simulation with the redboard.
 
-  1. Connecting a switch to turn the device on and off.  
+  1. Connect a switch to turn the device on and off.  
     
