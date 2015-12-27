@@ -82,7 +82,13 @@ then press space bar, then select one end of the power source and drag it until 
     
   1. Adjust the 'map' function call inside of the manualTune function to make the light turn off completely when there is no light.  
     
-  1. Adjust the 'map' function call inside of the manualTune function to make the light turn on when there is no light.       
+  1. Adjust the 'map' function call inside of the manualTune function to make the light turn on when there is no light.  
+    
+  1. Open 'Github desktop' and press the 'Changes' tab at the top of the screen.  
+    
+  1. Enter something into the 'Summary' field. Then press the 'Commit to (your branch name)' button.  
+    
+  1. Press the 'Sync' button.       
     
 1. Change the circuit and the code by:  
   
