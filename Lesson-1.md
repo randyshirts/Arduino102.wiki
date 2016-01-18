@@ -1,18 +1,18 @@
 **Learn About How Photo Resistors or Light Dependant Resistors(LDRs) Work**  
 Click the links to watch each video  
-[DA Physics Photo Resistor](https://www.youtube.com/watch?v=o4Kb8qSsX0o)  
+<a href="https://www.youtube.com/watch?v=o4Kb8qSsX0o" target="_blank">DA Physics Photo Resistor</a>  
   
 **Learn what LDRs can be used for**  
-[Street Lights](https://www.youtube.com/watch?v=GU1F-EgXFAQ)  
-[Laser Trip-wire Circuit](https://www.youtube.com/watch?v=BNfGoy5dqbg)  
-[Light Tracker](https://www.youtube.com/watch?v=ppkMosS0PoI)  
+<a href="https://www.youtube.com/watch?v=GU1F-EgXFAQ" target="_blank">Street Lights</a>  
+<a href="https://www.youtube.com/watch?v=BNfGoy5dqbg" target="_blank">Laser Trip-wire Circuit</a>  
+<a href="https://www.youtube.com/watch?v=ppkMosS0PoI" target="_blank">Light Tracker</a>
       
 **Read the lesson**  
 [Lesson6.pdf](https://github.com/randyshirts/Arduino102/blob/master/Lesson6_PhotoResistor.pdf)    
     
 **Play with the circuit simulator**  
 Circuit Simulator - right-click the link and select 'open in new tab'  
-[Circuit Simulator](http://lushprojects.com/circuitjs/)  
+<a href="http://lushprojects.com/circuitjs/" target="_blank">Circuit Simulator</a>  
   
 _Light up an LED when reistance is low. Use a pot to simulate a photo resistor_    
   
@@ -92,7 +92,7 @@ then press space bar, then select one end of the power source and drag it until 
     
 1. Change the circuit and the code by:  
   
-  1. Use a buzzer to make a sound when the light goes off (hint: use [AnalogWrite](https://www.arduino.cc/en/Reference/AnalogWrite) to make the buzzer make a sound). Remember that the piezo buzzers need more current than LEDs.   
+  1. Use a buzzer to make a sound when the light goes off (hint: use <a href="https://www.arduino.cc/en/Reference/AnalogWrite" target="_blank">AnalogWrite</a> to make the buzzer make a sound). Remember that the piezo buzzers need more current than LEDs.   
     
   1. Make the circuit that you designed in the simulation with the redboard.
 
