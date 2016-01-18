@@ -96,5 +96,25 @@ then press space bar, then select one end of the power source and drag it until 
     
   1. Make the circuit that you designed in the simulation with the redboard.
 
-  1. Connect a switch to turn the device on and off.  
+  1. Connect a switch to turn the device on and off. 
+  
+##Push your changes to Github  
+1. Save your code in Atmel Studio. Make sure it is saved inside your Arduino102 directory.  
+    
+1. Open Github Desktop and select Arduino102 on the left.  
+  
+1. Make sure your branch is selected. Select the 'Changes' tab near the top of the screen. 
+  
+  ![Commit](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopChanges.png)  
+  
+1. Enter some text to name your commit in the 'Summary' box near the bottom of the screen. Then press the 'Commit to (your name)' button. 
+  
+  ![Commit](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopCommitFields.png) 
+  
+1. Press the 'Sync' button in the top right-hand corner of the screen.  
+  
+  ![Sync Button](https://github.com/randyshirts/Arduino101/blob/master/Screenshots/GithubDesktopSyncButton.png)  
+  
+1. You are finished! Great work!  
+ 
     
