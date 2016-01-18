@@ -10,4 +10,4 @@ Github allows us to get the latest access to all class materials (lessons, code,
   
   1. Enter your username and password from github.com when the install asks you for them.  
   
-1. Clone the repository for your class(Arduino101 or Arduino102) to your computer and create your own branch(<a href="https://github.com/randyshirts/Arduino101/wiki/Cloning-From-Github-Using-Github-Desktop" target="_blank">Instructions</a>)    
+1. Clone the repository for your class(Arduino101 or Arduino102) to your computer and create your own branch(<a href="https://github.com/randyshirts/Arduino102/wiki/Cloning-From-Github-Using-Github-Desktop" target="_blank">Instructions</a>)    
