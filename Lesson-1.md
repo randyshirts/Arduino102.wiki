@@ -58,13 +58,17 @@ then press space bar, then select one end of the power source and drag it until 
   
   1. Select Arduino102 on the left side. 
     
-  1. Make sure your branch is selected and not 'master'   
+  1. Select the 'master' branch  
+    
+  1. Click the 'Sync' button on the right. 
   
-  1. Click the 'Sync' button on the right.  
+  1. Make sure your branch is selected and not 'master'  
+    
+  1. Click 'Update from Master'  	   
   
   1. Open Atmel Studio and open the 'Circuit6' project in your Arduino102 directory on your computer.  
     
-  1. Read through the code for 'Circuit 6' ad try to understand as much as you can. Pay special attention to the manualTune function.   
+  1. Read through the code for 'Circuit 6' and try to understand as much as you can. Pay special attention to the manualTune function.   
 
   1. Trace through your circuit and double-check everything is correct.
   
